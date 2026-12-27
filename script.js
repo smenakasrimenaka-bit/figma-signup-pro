@@ -1,4 +1,4 @@
-function signup() {
+function sbignup() {
   const name = document.getElementById("name").value.trim();
   const email = document.getElementById("email").value.trim();
   const password = document.getElementById("password").value;
@@ -7,9 +7,7 @@ function signup() {
 
   if (!name || !email || !password) {
     message.textContent = "Please fill all fields!";
-    message.style.color = "red";
-    return;
-  }
+    message.styl
 
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     message.textContent = "Enter a valid email!";
